@@ -23,7 +23,7 @@
 ### Projects
 | Project | What it does | Repo |
 | --- | --- | --- |
-| **Leaflytic** *(in progress)* | Plant health from leaf images | [View](https://github.com/MeghanaPidaparthi/Leaflytic) |
+| **Leaflytic** | Likely disease from a leaf photo | [Live](https://leaflytic.onrender.com/) · [Code](https://github.com/MeghanaPidaparthi/Leaflytic) |
 | **GitaGlow** | Bhagavad Gita learning platform | [View](https://github.com/MeghanaPidaparthi/GitaGlow) |
 | **KalaaBazaar** | Marketplace for local artisans | [View](https://github.com/MeghanaPidaparthi/KalaaBazaar) |
 | **AI Mock Interview** | Voice-based interview practice | |
